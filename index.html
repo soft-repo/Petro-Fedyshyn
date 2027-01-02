@@ -1,0 +1,1354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="format-detection" content="telephone=no">
+<meta name="theme-color" content="#f8fafc">
+<title>Petro Fedyshyn — Quality Engineering Manager | AI-QA & CoE Vision</title>
+<meta name="description" content="Petro Fedyshyn — Quality Engineering Manager with 10+ years leading QA teams, contributing to CoE standards, and building AI-native quality engineering systems.">
+
+<!-- Open Graph / Social Share (1200x630 banner recommended: save as og-banner.jpg in repo root) -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://soft-repo.github.io/Petro-Fedyshyn/">
+<meta property="og:title" content="Petro Fedyshyn — Quality Engineering Manager | AI-QA & CoE Vision">
+<meta property="og:description" content="10+ years in Quality Engineering leadership. Custom 11-dimension maturity model, 4-stage agentic QA pipeline, LLM evaluation, and fintech/payments assurance.">
+<meta property="og:image" content="https://soft-repo.github.io/Petro-Fedyshyn/og-banner.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Petro Fedyshyn — Quality Engineering Manager | AI-QA & CoE Vision">
+<meta name="twitter:description" content="Building AI-native Quality Engineering teams that ship faster without losing trust.">
+<meta name="twitter:image" content="https://soft-repo.github.io/Petro-Fedyshyn/og-banner.jpg">
+
+<style>
+  :root {
+    --bg: #ffffff;
+    --bg-alt: #f8fafc;
+    --surface: #ffffff;
+    --surface-2: #f1f5f9;
+    --ink: #0b1220;
+    --muted: #475569;
+    --line: #e2e8f0;
+    --accent: #2563eb;
+    --accent-2: #1d4ed8;
+    --emerald: #059669;
+    --amber: #d97706;
+    --purple: #7c3aed;
+    --slate-dark: #0b1220;
+    --slate-card: #111827;
+    --radius: 16px;
+    --shadow: 0 14px 36px -18px rgba(15, 23, 42, 0.16);
+    --font: -apple-system, BlinkMacSystemFont, "Inter", "SF Pro Display", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: var(--font);
+    color: var(--ink);
+    background: var(--bg);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 22px; }
+
+  .skip-link {
+    position: absolute; left: -9999px; top: 0; z-index: 100;
+    background: #0b1220; color: #fff; padding: 10px 14px; font-weight: 700; font-size: 13px;
+  }
+  .skip-link:focus { left: 0; }
+  :focus-visible { outline: 3px solid #93c5fd; outline-offset: 2px; }
+
+  /* TECHNICAL MONOSPACE PILLS */
+  code.tech, .tech-pill {
+    font-family: var(--mono);
+    font-size: 0.86em;
+    font-weight: 600;
+    background: #f1f5f9;
+    color: #0f172a;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    padding: 1px 6px;
+    white-space: nowrap;
+  }
+  .dark-section code.tech, .dark-section .tech-pill {
+    background: rgba(255,255,255,0.08);
+    color: #e2e8f0;
+    border-color: rgba(255,255,255,0.16);
+  }
+
+  /* HEADER */
+  header.nav {
+    position: sticky; top: 0; z-index: 50;
+    background: rgba(255, 255, 255, 0.94);
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--line);
+  }
+  @supports not ((backdrop-filter: blur(10px)) or (-webkit-backdrop-filter: blur(10px))) {
+    header.nav { background: #ffffff; }
+  }
+  .nav-inner {
+    display: flex; align-items: center; justify-content: space-between;
+    height: 64px; gap: 14px;
+  }
+  .brand { display: flex; flex-direction: column; line-height: 1.15; }
+  .brand strong { font-weight: 800; font-size: 14.5px; color: var(--ink); letter-spacing: -0.01em; }
+  .brand span { font-size: 11.5px; color: var(--muted); font-weight: 600; }
+  .nav-links { display: flex; gap: 18px; align-items: center; }
+  .nav-links a { color: var(--muted); font-size: 13px; font-weight: 600; }
+  .nav-links a:hover { color: var(--accent); text-decoration: none; }
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+    padding: 10px 15px; border-radius: 10px; font-weight: 700; font-size: 13px;
+    border: 1px solid transparent; cursor: pointer; transition: 0.15s ease;
+    text-decoration: none !important; font-family: inherit; min-height: 40px;
+  }
+  .btn-primary { background: var(--accent); color: #fff; }
+  .btn-primary:hover { background: var(--accent-2); }
+  .btn-dark { background: var(--ink); color: #fff; }
+  .btn-dark:hover { background: #1e293b; }
+  .btn-ghost { background: #fff; color: var(--ink); border-color: var(--line); }
+  .btn-ghost:hover { border-color: var(--accent); color: var(--accent); }
+  .cv-short { display: none; }
+
+  /* HERO */
+  .hero { padding: 46px 0 34px; background: #ffffff; border-bottom: 1px solid var(--line); }
+  .hero-grid { display: grid; grid-template-columns: 1.32fr 0.68fr; gap: 38px; align-items: center; }
+
+  .audience-switch {
+    display: inline-flex;
+    background: #e2e8f0;
+    padding: 4px;
+    border-radius: 999px;
+    margin-bottom: 14px;
+    gap: 3px;
+  }
+  .audience-btn {
+    border: none;
+    background: transparent;
+    color: #475569;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 6px 13px;
+    border-radius: 999px;
+    cursor: pointer;
+    transition: 0.15s ease;
+  }
+  .audience-btn.active {
+    background: #fff;
+    color: var(--ink);
+    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.12);
+  }
+  .path-pills { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 14px; }
+  .pill {
+    display: inline-flex; align-items: center; gap: 7px;
+    background: #fff; color: var(--ink);
+    border: 1px solid var(--line); border-radius: 999px;
+    padding: 4px 10px; font-size: 11.2px; font-weight: 700;
+  }
+  .pill.blue { background: #eff6ff; color: var(--accent-2); border-color: #bfdbfe; }
+  .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--emerald); display: inline-block; }
+
+  h1 {
+    font-size: clamp(31px, 4.2vw, 46px);
+    line-height: 1.09; letter-spacing: -0.03em; margin: 0 0 14px;
+    color: var(--ink);
+  }
+  h1 .accent { color: var(--accent); }
+  .hero-lead { font-size: 15.8px; color: var(--muted); max-width: 65ch; margin: 0 0 20px; min-height: 76px; line-height: 1.62; }
+  .hero-actions { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 22px; }
+
+  .metrics { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+  .metric { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 11px 12px; }
+  .metric .num { font-size: 18px; font-weight: 800; color: var(--ink); line-height: 1.15; }
+  .metric .lbl { font-size: 11.2px; color: var(--muted); margin-top: 3px; line-height: 1.3; }
+
+  /* TRUST STRIP WITH DOMAIN CONTEXT */
+  .trust-strip {
+    margin-top: 15px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+    font-size: 11.8px;
+    color: var(--muted);
+  }
+  .trust-strip strong { color: var(--ink); font-weight: 700; }
+  .trust-companies { display: inline-flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+  .trust-companies span {
+    background: #f8fafc;
+    border: 1px solid var(--line);
+    border-radius: 7px;
+    padding: 3px 9px;
+    font-weight: 600;
+    color: var(--ink);
+    font-size: 11.3px;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+  }
+  .trust-companies span i {
+    font-style: normal;
+    color: var(--muted);
+    font-weight: 500;
+  }
+
+  .portrait-card {
+    background: #fff; border: 1px solid var(--line); border-radius: 20px;
+    padding: 14px; box-shadow: var(--shadow);
+  }
+  .portrait-wrap {
+    width: 100%; aspect-ratio: 1 / 1; border-radius: 14px; overflow: hidden;
+    background: linear-gradient(135deg, #dbeafe, #e0e7ff 55%, #f0fdf4);
+    display: flex; align-items: center; justify-content: center;
+  }
+  .portrait-wrap img {
+    width: 100%; height: 100%; object-fit: cover;
+    object-position: 50% 22%;
+    transform: scale(1.22);
+    transform-origin: 50% 22%;
+    display: block;
+  }
+  .portrait-fallback {
+    display: none; width: 100%; height: 100%;
+    align-items: center; justify-content: center;
+    font-size: 72px; font-weight: 800; color: var(--accent-2);
+  }
+  .portrait-meta { padding: 12px 4px 2px; }
+  .portrait-meta strong { display: block; font-size: 15px; color: var(--ink); }
+  .portrait-meta span { font-size: 12.2px; color: var(--muted); display: block; margin-top: 2px; }
+  .portrait-meta a { font-size: 12.2px; font-weight: 600; display: inline-block; margin-top: 4px; }
+
+  /* SECTION RHYTHM & CONTRAST */
+  section { padding: 54px 0; border-bottom: 1px solid var(--line); }
+  section.bg-alt { background: var(--bg-alt); }
+  section.bg-white { background: #ffffff; }
+  .dark-section {
+    background: var(--slate-dark);
+    color: #f8fafc;
+    border-bottom: 1px solid #1e293b;
+  }
+  .dark-section h2 { color: #ffffff; }
+  .dark-section .section-sub { color: #94a3b8; }
+  .dark-section .eyebrow { color: #60a5fa; }
+
+  .eyebrow {
+    text-transform: uppercase; letter-spacing: 0.09em; font-size: 11.5px;
+    font-weight: 800; color: var(--accent); margin: 0 0 6px;
+  }
+  h2 { font-size: clamp(22px, 2.7vw, 31px); line-height: 1.16; margin: 0 0 10px; letter-spacing: -0.025em; }
+  .section-sub { color: var(--muted); max-width: 65ch; margin: 0 0 24px; font-size: 15px; line-height: 1.64; }
+
+  .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+  .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+  .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+  .card {
+    background: var(--surface); border: 1px solid var(--line);
+    border-radius: var(--radius); padding: 18px; box-shadow: 0 2px 10px rgba(15,23,42,.03);
+  }
+  .card h3 { margin: 0 0 7px; font-size: 15.5px; letter-spacing: -0.01em; }
+  .card p { margin: 0 0 8px; color: var(--muted); font-size: 13.5px; max-width: 65ch; line-height: 1.62; }
+  .card ul { margin: 0; padding-left: 17px; color: var(--muted); font-size: 12.8px; line-height: 1.58; }
+  .card li { margin-bottom: 4px; }
+  .tag {
+    display: inline-block; font-size: 11px; font-weight: 700;
+    padding: 3px 8px; border-radius: 999px; margin-bottom: 10px;
+    background: #eff6ff; color: var(--accent-2); border: 1px solid #bfdbfe;
+  }
+  .tag.green { background: #ecfdf5; color: #047857; border-color: #a7f3d0; }
+  .tag.amber { background: #fffbeb; color: #b45309; border-color: #fde68a; }
+  .tag.purple { background: #f5f3ff; color: #6d28d9; border-color: #ddd6fe; }
+
+  /* DARK AGENTIC QA PIPELINE WITH FLOW LINE & TAKEAWAYS */
+  .pipeline-wrap {
+    position: relative;
+    padding-top: 8px;
+  }
+  .pipeline-progress {
+    display: none;
+  }
+  @media (min-width: 900px) {
+    .pipeline-progress {
+      display: block;
+      position: absolute;
+      top: 66px;
+      left: 8%;
+      right: 8%;
+      height: 2px;
+      background: linear-gradient(90deg, #8b5cf6 0%, #64748b 35%, #38bdf8 68%, #10b981 100%);
+      opacity: 0.55;
+      z-index: 0;
+    }
+  }
+  .pipeline-grid {
+    position: relative;
+    z-index: 1;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 1rem;
+  }
+  .stage-card {
+    background: var(--slate-card);
+    color: #f9fafb;
+    border: 1px solid #374151;
+    border-radius: 12px;
+    padding: 1.25rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+  }
+  .stage-card.gate { border-color: #10b981; box-shadow: 0 0 0 1px rgba(16,185,129,.2); }
+  .stage-card.judge { border-color: #38bdf8; }
+  .stage-card.orch { border-color: #a78bfa; }
+
+  .stage-step {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 10.5px;
+    font-weight: 800;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+    color: #94a3b8;
+    margin-bottom: 8px;
+  }
+  .stage-card.orch .stage-step { color: #c4b5fd; }
+  .stage-card.judge .stage-step { color: #7dd3fc; }
+  .stage-card.gate .stage-step { color: #6ee7b7; }
+  .stage-card h3 {
+    margin: 0 0 6px;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    color: #fff;
+  }
+  .stage-card p {
+    margin: 0 0 14px;
+    font-size: 12.5px;
+    line-height: 1.5;
+    color: #cbd5e1;
+  }
+  .stage-takeaway {
+    margin-top: auto;
+    padding-top: 10px;
+    border-top: 1px dashed rgba(255,255,255,0.15);
+    font-size: 11.6px;
+    font-weight: 700;
+    color: #f8fafc;
+    display: flex;
+    gap: 6px;
+    align-items: flex-start;
+  }
+  .stage-card.orch .stage-takeaway span.k { color: #c4b5fd; }
+  .stage-card.judge .stage-takeaway span.k { color: #7dd3fc; }
+  .stage-card.gate .stage-takeaway span.k { color: #6ee7b7; }
+  .stage-takeaway span.k {
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: #94a3b8;
+    flex-shrink: 0;
+  }
+
+  /* CONCRETE ARTIFACT BLOCK */
+  .artifact-grid {
+    margin-top: 16px;
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: 14px;
+    align-items: stretch;
+  }
+  .artifact-card {
+    background: #111827;
+    border: 1px solid #374151;
+    border-radius: 12px;
+    padding: 16px 18px;
+  }
+  .artifact-title {
+    font-size: 11px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.07em;
+    color: #94a3b8;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .artifact-title span.file {
+    font-family: var(--mono);
+    color: #60a5fa;
+    text-transform: none;
+    letter-spacing: 0;
+    font-weight: 600;
+  }
+  pre.code-artifact {
+    margin: 0;
+    font-family: var(--mono);
+    font-size: 12px;
+    line-height: 1.55;
+    color: #e2e8f0;
+    overflow-x: auto;
+    background: rgba(0,0,0,0.28);
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid rgba(255,255,255,0.08);
+  }
+  pre.code-artifact .c { color: #94a3b8; }
+  pre.code-artifact .k { color: #c4b5fd; }
+  pre.code-artifact .s { color: #6ee7b7; }
+  pre.code-artifact .f { color: #7dd3fc; }
+
+  .artifact-notes {
+    font-size: 12.4px;
+    color: #cbd5e1;
+    line-height: 1.55;
+  }
+  .artifact-notes ul {
+    margin: 8px 0 0;
+    padding-left: 16px;
+  }
+  .artifact-notes li { margin-bottom: 5px; }
+
+  .pipeline-caption {
+    margin-top: 14px;
+    background: #111827;
+    color: #cbd5e1;
+    border: 1px solid #374151;
+    border-radius: 10px;
+    padding: 0.85rem 1.1rem;
+    font-size: 12.4px;
+    line-height: 1.55;
+  }
+  .pipeline-caption strong { color: #fff; }
+
+  details.framework {
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    padding: 0.9rem 1.1rem;
+    margin-bottom: 0.75rem;
+  }
+  details.framework summary {
+    font-weight: 600;
+    cursor: pointer;
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    font-size: 14.5px;
+    color: var(--ink);
+  }
+  details.framework summary::-webkit-details-marker { display: none; }
+  details.framework summary:focus-visible {
+    outline: 2px solid #93c5fd;
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+  details.framework summary .chev {
+    width: 22px; height: 22px; border-radius: 50%;
+    border: 1px solid #e5e7eb;
+    display: inline-flex; align-items: center; justify-content: center;
+    color: #6b7280; font-size: 14px; flex-shrink: 0; transition: transform 0.15s;
+  }
+  details.framework[open] summary .chev {
+    transform: rotate(45deg);
+    color: var(--accent);
+    border-color: var(--accent);
+  }
+  details.framework .framework-body {
+    padding-top: 12px;
+    margin-top: 12px;
+    border-top: 1px solid #e5e7eb;
+  }
+
+  /* IMPACT */
+  .impact-card { border-left: 4px solid var(--accent); }
+  .impact-card.green { border-left-color: var(--emerald); }
+  .impact-card.amber { border-left-color: var(--amber); }
+  .impact-card.purple { border-left-color: var(--purple); }
+  .impact-num { font-size: 24px; font-weight: 800; color: var(--ink); line-height: 1.05; margin-bottom: 5px; }
+  .impact-context { font-size: 11.4px; font-weight: 700; color: var(--accent); text-transform: uppercase; letter-spacing: 0.04em; margin-bottom: 6px; }
+
+  /* MATURITY MODEL */
+  .dim-selector-box {
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 14px 16px;
+    margin-bottom: 14px;
+  }
+  .dim-selector-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 10px;
+  }
+  .mat-hint {
+    display: inline-flex; align-items: center; gap: 6px;
+    font-size: 11.8px; font-weight: 700; color: var(--accent-2);
+    background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 999px;
+    padding: 3px 10px;
+  }
+  .dim-selected-label { font-size: 12.5px; font-weight: 700; color: var(--muted); }
+  .dim-selected-label strong { color: var(--ink); }
+  .maturity-controls { display: flex; gap: 7px; flex-wrap: wrap; }
+  .m-tab {
+    border: 1px solid var(--line); background: #f8fafc; color: var(--muted);
+    padding: 6px 10px; border-radius: 8px; font-size: 12px; font-weight: 700;
+    cursor: pointer; font-family: inherit; transition: 0.12s; min-height: 34px;
+    display: inline-flex; align-items: center; gap: 5px;
+  }
+  .m-tab:hover { border-color: var(--accent); color: var(--accent); background: #fff; }
+  .m-tab.active { background: var(--accent); color: #fff; border-color: var(--accent); box-shadow: 0 2px 6px rgba(37,99,235,.25); }
+
+  .m-stage-cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+  }
+  .m-stage-card {
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 14px;
+    min-height: 134px;
+  }
+  .m-stage-card.adhoc { border-top: 4px solid #94a3b8; }
+  .m-stage-card.structured { border-top: 4px solid #60a5fa; }
+  .m-stage-card.integrated { border-top: 4px solid #2563eb; }
+  .m-stage-card.continuous { border-top: 4px solid #059669; }
+  .m-stage-badge {
+    display: inline-block;
+    font-size: 10.5px;
+    font-weight: 800;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 7px;
+  }
+  .m-stage-card p { margin: 0; font-size: 12.6px; color: var(--muted); line-height: 1.52; max-width: 65ch; }
+
+  /* APPROACH TABS */
+  .approach-tabs {
+    display: inline-flex;
+    background: #e2e8f0;
+    padding: 4px;
+    border-radius: 10px;
+    margin-bottom: 16px;
+    gap: 4px;
+    flex-wrap: wrap;
+  }
+  .approach-tab {
+    border: none;
+    background: transparent;
+    color: var(--muted);
+    font-family: inherit;
+    font-size: 12.5px;
+    font-weight: 700;
+    padding: 8px 13px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.15s;
+  }
+  .approach-tab.active {
+    background: #fff;
+    color: var(--ink);
+    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.12);
+  }
+  .approach-panel { display: none; }
+  .approach-panel.active { display: block; }
+
+  .timeline-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+  .phase { background: var(--surface-2); border: 1px solid var(--line); border-radius: 12px; padding: 14px; }
+  .phase .step {
+    display: inline-flex; width: 24px; height: 24px; border-radius: 50%;
+    background: var(--accent); color: #fff; align-items: center; justify-content: center;
+    font-weight: 800; font-size: 12px; margin-bottom: 6px;
+  }
+  .phase strong { display: block; font-size: 14px; margin-bottom: 4px; color: var(--ink); }
+  .phase span { display: block; font-size: 12.8px; color: var(--muted); line-height: 1.56; }
+
+  .feas-list { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 14px; }
+  .feas-item {
+    background: var(--surface-2); border: 1px solid var(--line);
+    border-radius: 10px; padding: 11px 13px; margin-bottom: 8px;
+  }
+  .feas-item strong { display: block; font-size: 13.8px; margin-bottom: 2px; }
+  .feas-item span { font-size: 12.8px; color: var(--muted); line-height: 1.55; }
+  .prereq-box { background: #111827; color: #e2e8f0; border-radius: 12px; padding: 16px; }
+  .prereq-box h4 { margin: 0 0 8px; color: #fff; font-size: 14.2px; }
+  .prereq-box ul { margin: 0 0 10px; padding-left: 17px; font-size: 12.8px; color: #cbd5e1; }
+  .prereq-box li { margin-bottom: 5px; }
+
+  /* VALUES */
+  .value-strip { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+  .value-card { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 14px; }
+  .value-card strong { display: block; font-size: 14px; margin-bottom: 3px; }
+  .value-card span { font-size: 13px; color: var(--muted); line-height: 1.55; }
+
+  /* CONTACT */
+  .contact-card {
+    max-width: 680px;
+    background: #111827;
+    color: #e2e8f0;
+    border-radius: 20px;
+    padding: 28px;
+  }
+  .contact-card h3 { color: #fff; margin: 0 0 8px; font-size: 20px; }
+  .contact-card p { color: #cbd5e1; font-size: 14px; margin: 0 0 20px; line-height: 1.6; }
+  .contact-primary-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 18px;
+  }
+  .contact-primary-row .btn-primary { padding: 12px 20px; font-size: 13.8px; }
+  .contact-secondary-links {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+    padding-top: 14px;
+    border-top: 1px solid rgba(255,255,255,.14);
+    font-size: 13px;
+  }
+  .contact-secondary-links a {
+    color: #cbd5e1;
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .contact-secondary-links a:hover { color: #fff; text-decoration: underline; }
+  .copy-link-btn {
+    background: transparent;
+    border: none;
+    color: #94a3b8;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    padding: 0;
+  }
+  .copy-link-btn:hover { color: #fff; text-decoration: underline; }
+  .copy-status { font-size: 12px; color: #6ee7b7; min-height: 16px; margin-top: 6px; }
+
+  footer { padding: 22px 0 38px; background: #f8fafc; color: #64748b; font-size: 12.5px; }
+
+  @media (pointer: coarse) {
+    .btn, .m-tab, .audience-btn, .approach-tab { min-height: 44px; }
+  }
+  @media (max-width: 960px) {
+    .hero-grid { grid-template-columns: 1fr; }
+    .grid-4 { grid-template-columns: repeat(2, 1fr); }
+    .grid-3, .timeline-3, .value-strip { grid-template-columns: 1fr; }
+    .grid-2, .feas-list, .m-stage-cards { grid-template-columns: repeat(2, 1fr); }
+    .artifact-grid { grid-template-columns: 1fr; }
+    .metrics { grid-template-columns: repeat(2, 1fr); }
+    .nav-links { display: none; }
+  }
+  @media (max-width: 560px) {
+    .wrap { padding: 0 16px; }
+    .brand span { display: none; }
+    .cv-long { display: none; }
+    .cv-short { display: inline; }
+    .nav-inner > .btn { padding: 8px 10px; font-size: 12px; }
+    .hero-actions { flex-direction: column; }
+    .hero-actions .btn { width: 100%; }
+    .m-stage-cards { grid-template-columns: 1fr; }
+    .hero-lead { min-height: auto; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { transition: none !important; animation: none !important; }
+  }
+</style>
+</head>
+<body>
+<a class="skip-link" href="#top">Skip to content</a>
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <div class="brand">
+      <strong>Petro Fedyshyn</strong>
+      <span>Quality Engineering Manager</span>
+    </div>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#vision">Vision</a>
+      <a href="#architecture">AI-QA Pipeline</a>
+      <a href="#impact">Impact</a>
+      <a href="#maturity">Maturity Model</a>
+      <a href="#approach">Approach</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-dark" href="Petro-Fedyshyn-CV.pdf" target="_blank" rel="noopener">
+      <span class="cv-long">Download CV (PDF)</span>
+      <span class="cv-short">CV (PDF)</span>
+    </a>
+  </div>
+</header>
+
+<!-- HERO (White) -->
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="audience-switch" role="tablist" aria-label="Choose focus area">
+        <button type="button" class="audience-btn active" id="btnFocusLead" role="tab" aria-selected="true">Leadership &amp; Team Growth</button>
+        <button type="button" class="audience-btn" id="btnFocusCoe" role="tab" aria-selected="false">CoE &amp; AI-QA Transformation</button>
+      </div>
+
+      <div class="path-pills">
+        <span class="pill blue"><span class="dot"></span> Quality Engineering Manager</span>
+        <span class="pill">Open to Full-Time Leadership &amp; Advisory</span>
+      </div>
+
+      <h1>Building <span class="accent">AI-native Quality Engineering</span> teams that ship faster without losing trust.</h1>
+
+      <p class="hero-lead" id="heroLead">
+        Quality Engineering Manager with 10+ years owning testing functions and leading teams. I bring a clear vision and hands-on execution to contribute to <strong>team development, CoE standards, and reliable AI-driven delivery</strong> — open to full-time leadership roles or advisory engagements.
+      </p>
+
+      <div class="hero-actions">
+        <a class="btn btn-primary" id="heroPrimaryCta" href="https://cal.com/peter-fedyshyn-pnhmog" target="_blank" rel="noopener">Book a 15-min Chat</a>
+        <a class="btn btn-ghost" id="heroSecondaryCta" href="#impact">View Proof of Impact</a>
+      </div>
+
+      <div class="metrics">
+        <div class="metric"><div class="num">10+ yrs</div><div class="lbl">QE Leadership</div></div>
+        <div class="metric"><div class="num">-30%</div><div class="lbl">Defects</div></div>
+        <div class="metric"><div class="num">+25%</div><div class="lbl">Coverage</div></div>
+        <div class="metric"><div class="num">4-Stage</div><div class="lbl">Agentic QA</div></div>
+      </div>
+
+      <!-- ANCHORED ENTERPRISE LOGOS WITH DOMAIN TAGS -->
+      <div class="trust-strip">
+        <strong>Enterprise &amp; platform context:</strong>
+        <span class="trust-companies">
+          <span>Adidas <i>· Connected Hardware</i></span>
+          <span>Amway <i>· Retail &amp; Distribution</i></span>
+          <span>Schlumberger <i>· Oil &amp; Gas Enterprise</i></span>
+          <span>TUI <i>· Travel &amp; Payments</i></span>
+        </span>
+      </div>
+    </div>
+
+    <div class="portrait-card">
+      <div class="portrait-wrap">
+        <img src="photo.jpg" alt="Petro Fedyshyn" loading="eager" onerror="this.style.display='none';document.getElementById('portrait-fallback').style.display='flex';">
+        <div id="portrait-fallback" class="portrait-fallback">PF</div>
+      </div>
+      <div class="portrait-meta">
+        <strong>Petro Fedyshyn</strong>
+        <span>Quality Engineering Manager · Lviv, Ukraine · English C1 · ISTQB</span>
+        <a href="https://www.linkedin.com/in/petro-fedyshyn/" target="_blank" rel="noopener">linkedin.com/in/petro-fedyshyn</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VISION (Off-white #F8FAFC) -->
+<section id="vision" class="bg-alt">
+  <div class="wrap">
+    <p class="eyebrow">Vision &amp; Contribution</p>
+    <h2>How I contribute from day one</h2>
+    <p class="section-sub">Strategic pillars focused on people, standards, safe AI adoption, and trust — without duplicating metric tables or deep playbooks.</p>
+
+    <div class="grid-4">
+      <div class="card">
+        <span class="tag">People</span>
+        <h3>Team Development</h3>
+        <p>Growing engineers through structured mentoring, clear career expectations, and practical enablement.</p>
+      </div>
+      <div class="card">
+        <span class="tag green">CoE &amp; Standards</span>
+        <h3>Horizontal Quality Practice</h3>
+        <p>Contributing to CoE evolution, QA chapters, shared release gates, and consistent engineering standards across teams.</p>
+      </div>
+      <div class="card">
+        <span class="tag purple">AI Adoption</span>
+        <h3>Pragmatic AI-QA</h3>
+        <p>Embedding AI acceleration where it reduces real toil — with human control and guardrails so quality never becomes a black box.</p>
+      </div>
+      <div class="card">
+        <span class="tag amber">Trust</span>
+        <h3>Regulated &amp; Fintech Assurance</h3>
+        <p>Protecting execution integrity, audit readiness, and strict data boundaries in high-trust domains.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AGENTIC QA PIPELINE (Deep Slate Contrast Block) -->
+<section id="architecture" class="dark-section">
+  <div class="wrap">
+    <p class="eyebrow">Agentic QA Pipeline</p>
+    <h2>Orchestrated agents, judge-gated delivery, human control</h2>
+    <p class="section-sub">Built in production and pilot: specialist agents execute lifecycle work, an orchestrator keeps accountability, and a judge agent plus deterministic checks prevent plausible-looking tests from masking real regressions.</p>
+
+    <div class="pipeline-wrap">
+      <div class="pipeline-progress" aria-hidden="true"></div>
+
+      <div class="pipeline-grid">
+        <div class="stage-card orch">
+          <div>
+            <div class="stage-step">01 · Orchestration</div>
+            <h3>APEX-ORCHESTRATOR</h3>
+            <p>Decomposes requests, delegates to specialists, tracks progress, consolidates results.</p>
+          </div>
+          <div class="stage-takeaway">
+            <span class="k">Impact</span>
+            <span>Prevents runaway token spend and uncoordinated agent loops.</span>
+          </div>
+        </div>
+
+        <div class="stage-card">
+          <div>
+            <div class="stage-step">02 · Execution</div>
+            <h3>SPECIALIST AGENT POOL</h3>
+            <p>Requirements · Test design &amp; generation · API/UI · Regression prioritisation · Bug triage · Reporting.</p>
+          </div>
+          <div class="stage-takeaway">
+            <span class="k">Impact</span>
+            <span>Faster test authoring &amp; triage across API, UI, and regression.</span>
+          </div>
+        </div>
+
+        <div class="stage-card judge">
+          <div>
+            <div class="stage-step">03 · Quality Gate</div>
+            <h3>AGENT-JUDGE</h3>
+            <p>Detects loops, scope drift, hallucinations, policy violations; can halt, redirect, or fail work with evidence.</p>
+          </div>
+          <div class="stage-takeaway">
+            <span class="k">Impact</span>
+            <span>Stops scope drift and hallucinated assertions before merge.</span>
+          </div>
+        </div>
+
+        <div class="stage-card gate">
+          <div>
+            <div class="stage-step">04 · Human Control</div>
+            <h3>HUMAN-IN-THE-LOOP GATE</h3>
+            <p>Approval on high-risk assertions + deterministic sentinel agents cannot modify.</p>
+          </div>
+          <div class="stage-takeaway">
+            <span class="k">Impact</span>
+            <span>Zero unapproved changes to high-risk production assertions.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CONCRETE ARTIFACT / EXAMPLE -->
+    <div class="artifact-grid">
+      <div class="artifact-card">
+        <div class="artifact-title">
+          <span>Sanitized Artifact · Deterministic Sentinel &amp; Judge Halt Rule</span>
+          <span class="file">sentinel_checkout.rule.yaml</span>
+        </div>
+<pre class="code-artifact"><span class="c"># Deterministic sentinel (read-only to AI agents)</span>
+<span class="k">assert_rule:</span> <span class="s">"checkout.payment_intent.status == 'authorized'"</span>
+<span class="k">immutable:</span> <span class="s">true</span>  <span class="c"># agents cannot self-heal or rewrite this assertion</span>
+
+<span class="c"># AGENT-JUDGE pre-delivery halt criteria</span>
+<span class="k">halt_if:</span>
+  - <span class="f">assertion_modified_without_human_approval</span>(rule=<span class="s">"checkout.payment_intent"</span>)
+  - <span class="f">false_positive_rate</span>() &gt; <span class="s">0.08</span>
+  - <span class="f">scope_drift_detected</span>() <span class="k">or</span> <span class="f">hallucinated_endpoint</span>()
+<span class="k">on_halt:</span> <span class="s">"reject_agent_patch · attach_diff_evidence · require_human_signoff"</span></pre>
+      </div>
+
+      <div class="artifact-card">
+        <div class="artifact-title">
+          <span>Why This Matters to Engineering Leaders</span>
+        </div>
+        <div class="artifact-notes">
+          <p>Agentic QA only scales when <strong>self-healing cannot silently weaken business assertions</strong>. The sentinel layer stays outside agent write access, while the judge agent blocks drift before code reaches production.</p>
+          <ul>
+            <li>Predictable CI behavior under non-deterministic AI outputs</li>
+            <li>Auditable trail for fintech/payments compliance</li>
+            <li>Token spend bounded per task and per pipeline run</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="pipeline-caption">
+      <strong>Failure-mode controls:</strong> validation rules per agent · false-positive tracking · deterministic assertion sentinel · strict data boundaries for external AI · token/model spend telemetry.
+    </div>
+  </div>
+</section>
+
+<!-- PROOF OF IMPACT (Clean White #FFFFFF) -->
+<section id="impact" class="bg-white">
+  <div class="wrap">
+    <p class="eyebrow">Proof of Impact</p>
+    <h2>Measured outcomes with delivery context</h2>
+    <p class="section-sub">Business and engineering outcomes across B2B SaaS payments, connected hardware, retail/distribution, oil &amp; gas enterprise, and travel platforms.</p>
+
+    <div class="grid-2">
+      <div class="card impact-card">
+        <div class="impact-context">B2B SaaS Payments · QA Team ~10</div>
+        <div class="impact-num">-30% defects</div>
+        <h3>Risk-based testing plan from zero</h3>
+        <p>Assessed an existing testing function against a custom maturity model, identified coverage/process/tooling gaps, and built a risk-based testing and automation plan that cut reported defects by 30%.</p>
+      </div>
+
+      <div class="card impact-card green">
+        <div class="impact-context">Production &amp; Pilot Rollout · QA Automation</div>
+        <div class="impact-num">Safer releases</div>
+        <h3>Reduced false-positive noise &amp; masked regressions</h3>
+        <p>Introduced human-in-the-loop assertion approval and deterministic sentinel checks so AI-generated tests could not silently weaken coverage — protecting deployment reliability while scaling agentic workflows.</p>
+      </div>
+
+      <div class="card impact-card amber">
+        <div class="impact-context">Adidas · Connected Hardware &amp; Mobile</div>
+        <div class="impact-num">+25% coverage</div>
+        <h3>Automated regression &amp; CI/CD integration</h3>
+        <p>Built <code class="tech">Playwright</code>, <code class="tech">Appium</code>, and <code class="tech">TypeScript</code> regression suites with AI-assisted tooling, integrated into <code class="tech">Jenkins</code> CI/CD, and scaled automated coverage by 25%.</p>
+      </div>
+
+      <div class="card impact-card purple">
+        <div class="impact-context">Cross-team influence · Fintech &amp; Payments</div>
+        <div class="impact-num">Audit-ready QA</div>
+        <h3>Maturity model &amp; privacy boundaries adoption</h3>
+        <p>Advised QA engineers in other teams on adopting the maturity model and agentic workflow; established explicit test-data privacy rules for external AI tools in a regulated payments context.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MATURITY MODEL (Off-white #F8FAFC) -->
+<section id="maturity" class="bg-alt">
+  <div class="wrap">
+    <p class="eyebrow">Assessment Framework</p>
+    <h2>Custom 11-dimension maturity model</h2>
+    <p class="section-sub">Used to assess the current state of a testing function and turn gaps into a prioritised roadmap across Ad-hoc, Structured, Integrated, and Continuous stages.</p>
+
+    <div class="dim-selector-box">
+      <div class="dim-selector-head">
+        <span class="mat-hint">Interactive · Choose a dimension below</span>
+        <span class="dim-selected-label">Viewing: <strong id="activeDimName">Quality Culture &amp; Ownership</strong></span>
+      </div>
+      <div class="maturity-controls" id="dimControls" role="group" aria-label="11 maturity dimensions"></div>
+    </div>
+
+    <div class="m-stage-cards" id="dimPanel" aria-live="polite"></div>
+  </div>
+</section>
+
+<!-- APPROACH (White #FFFFFF) -->
+<section id="approach" class="bg-white">
+  <div class="wrap">
+    <p class="eyebrow">Approach &amp; Operational Depth</p>
+    <h2>Onboarding plan or CoE diagnostic scope</h2>
+    <p class="section-sub">Both pathways apply whether you are evaluating a full-time QE Manager or a structured diagnostic engagement.</p>
+
+    <div class="approach-tabs" role="tablist" aria-label="Approach pathway">
+      <button type="button" class="approach-tab active" id="tabOnboard" role="tab" aria-selected="true">90-Day Onboarding Plan</button>
+      <button type="button" class="approach-tab" id="tabDiag" role="tab" aria-selected="false">2–6 Week CoE Diagnostic</button>
+    </div>
+
+    <!-- TAB 1 -->
+    <div class="approach-panel active" id="panelOnboard" role="tabpanel">
+      <details class="framework" open>
+        <summary>
+          <span>90-Day Onboarding Plan — Assess → Prove → Scale</span>
+          <span class="chev" aria-hidden="true">+</span>
+        </summary>
+        <div class="framework-body">
+          <div class="timeline-3">
+            <div class="phase">
+              <div class="step">1</div>
+              <strong>Days 1–30 · Assess &amp; Align</strong>
+              <span>Maturity assessment across process, skills, coverage, tooling, and compliance. Review the last 3 escaped defects for the common thread. Output: prioritised roadmap + 2-product pilot shortlist.</span>
+            </div>
+            <div class="phase">
+              <div class="step">2</div>
+              <strong>Month 2 · Controlled pilots</strong>
+              <span>One stable UI/API product + one high-change or regulatory-sensitive product. Human-in-the-loop assertion gate, deterministic sentinel, and KPIs: escaped defects, false-positive ratio, token spend.</span>
+            </div>
+            <div class="phase">
+              <div class="step">3</div>
+              <strong>Month 3 · Scale through the matrix</strong>
+              <span>Use pilot evidence to give QA Leads a self-service workflow. Co-build CoE/QA chapters, competency matrix, interview standards, and leadership risk reporting.</span>
+            </div>
+          </div>
+        </div>
+      </details>
+
+      <details class="framework">
+        <summary>
+          <span>Dual-Track AI-QA &amp; CoE Operational Blueprint</span>
+          <span class="chev" aria-hidden="true">+</span>
+        </summary>
+        <div class="framework-body">
+          <div class="grid-2">
+            <div class="card">
+              <span class="tag green">Track 1 · AI for QA</span>
+              <h3>SDLC Acceleration</h3>
+              <p>Custom QA assistants, prompt libraries, and agentic test-generation workflows across delivery teams — cutting manual QC and automation bottlenecks.</p>
+              <ul>
+                <li>Requirements analysis, test design, linking, regression prioritization, bug triage</li>
+                <li>API/DB validation and self-healing pipelines with human-in-the-loop gates</li>
+                <li>PoC → small rollout → scale</li>
+              </ul>
+            </div>
+            <div class="card">
+              <span class="tag purple">Track 2 · QA for AI</span>
+              <h3>Evaluation, Safety &amp; Governance</h3>
+              <p>Evaluation frameworks for <code class="tech">RAG</code> pipelines, hallucination/drift testing, guardrails, and adversarial validation before release.</p>
+              <ul>
+                <li><code class="tech">LLM-as-a-judge</code> calibrated against human-reviewed samples; false-positive controls</li>
+                <li><code class="tech">RAG</code> grounding &amp; output quality evaluation</li>
+                <li>Red-teaming: prompt injection, grounding failures, policy bypass, unauthorized tool access</li>
+              </ul>
+            </div>
+          </div>
+          <p style="margin-top:12px; color:var(--muted); font-size:13.2px; max-width:65ch;"><strong>CoE stages:</strong> Discovery (2–6 weeks) → Launchpad (PoCs/accelerators &amp; rescue) → Adoption (AI governance, QA chapters, competency matrices, policy adjustment).</p>
+        </div>
+      </details>
+    </div>
+
+    <!-- TAB 2 -->
+    <div class="approach-panel" id="panelDiag" role="tabpanel">
+      <details class="framework" open>
+        <summary>
+          <span>Technical Feasibility — 5 Dimensions</span>
+          <span class="chev" aria-hidden="true">+</span>
+        </summary>
+        <div class="framework-body">
+          <div>
+            <div class="feas-item">
+              <strong>1 · Architecture &amp; Testability</strong>
+              <span>Service boundaries, API/UI/contract surfaces, non-prod environments, controllable test data, observability access.</span>
+            </div>
+            <div class="feas-item">
+              <strong>2 · Delivery Flow</strong>
+              <span>CI/CD maturity, release cadence, automated quality gates, regression runtime, pipeline hooks.</span>
+            </div>
+            <div class="feas-item">
+              <strong>3 · AI Readiness &amp; Guardrails</strong>
+              <span>Approved tools/models, data classification, prompt/security policy, human-review gates, token/spend controls.</span>
+            </div>
+            <div class="feas-item">
+              <strong>4 · People, Ownership &amp; CoE</strong>
+              <span>Named sponsor, QA/Dev shared ownership, QA chapter availability, competency matrix, interview standards.</span>
+            </div>
+            <div class="feas-item">
+              <strong>5 · Compliance &amp; Security</strong>
+              <span>Finance/payments/crypto obligations (<code class="tech">PCI-DSS</code>, <code class="tech">SOC 2</code>, <code class="tech">MiCA</code>, <code class="tech">KYC/AML</code>, <code class="tech">GDPR/CCPA</code> awareness), CISO alignment, audit-ready evidence, privacy boundaries for AI.</span>
+            </div>
+          </div>
+        </div>
+      </details>
+
+      <details class="framework">
+        <summary>
+          <span>Prerequisites, Deliverables &amp; Diagnostic Scope (2–6 Weeks)</span>
+          <span class="chev" aria-hidden="true">+</span>
+        </summary>
+        <div class="framework-body">
+          <div class="feas-list">
+            <div class="prereq-box">
+              <h4>Prerequisites for a 2–6 week diagnostic</h4>
+              <ul>
+                <li>Named executive or delivery sponsor</li>
+                <li>Read access to repos, CI/CD, and non-prod environments</li>
+                <li>Clear data-privacy rules for test envs and external AI</li>
+                <li>Agreed Definition of Done &amp; release-gate expectations</li>
+                <li>Baseline KPIs: escaped defects, flaky rate, regression time, token spend</li>
+              </ul>
+              <h4>Deliverables</h4>
+              <p style="margin:0; color:#cbd5e1; font-size:12.8px;">Feasibility verdict · prioritised roadmap · PoC scope · governance/CoE plan. NDA available; no real customer data in test environments.</p>
+            </div>
+            <div>
+              <div class="feas-item">
+                <strong>CoE Stages</strong>
+                <span>Discovery (2–6 weeks) → Launchpad (PoCs/accelerators &amp; rescue) → Adoption (AI governance, QA chapters, competency matrices, policy adjustment).</span>
+              </div>
+              <div class="feas-item">
+                <strong>When it’s a fit</strong>
+                <span>You need independent maturity assessment, CoE setup, or an AI-QA pilot with strict human-in-the-loop guardrails — whether as a full-time hire or scoped engagement.</span>
+              </div>
+              <div class="feas-item">
+                <strong>When it’s not a fit</strong>
+                <span>If you need 100% autonomous testing without human review, or cannot provide non-prod access and data controls.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- VALUES (Off-white #F8FAFC) -->
+<section id="values" class="bg-alt">
+  <div class="wrap">
+    <p class="eyebrow">Personal Values</p>
+    <h2>Universal values behind how I lead and collaborate</h2>
+
+    <div class="value-strip">
+      <div class="value-card"><strong>1. Ownership &amp; Execution</strong><span>End-to-end responsibility and measurable results.</span></div>
+      <div class="value-card"><strong>2. Continuous Growth</strong><span>Curious, fast-adapting, constantly improving the craft.</span></div>
+      <div class="value-card"><strong>3. Customer &amp; Business Value</strong><span>Solving real user problems, not just closing tickets.</span></div>
+      <div class="value-card"><strong>4. Teamwork &amp; Support</strong><span>Open collaboration, shared knowledge, teammate success.</span></div>
+      <div class="value-card"><strong>5. Trust &amp; Transparency</strong><span>Honest communication, early risk surfacing, kept commitments.</span></div>
+      <div class="value-card"><strong>6. Empathy &amp; Respect</strong><span>Active listening and respect in every interaction.</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT (White #FFFFFF) -->
+<section id="contact" class="bg-white" style="border-bottom:none;">
+  <div class="wrap">
+    <p class="eyebrow">Talk to Me Directly</p>
+    <h2>Book a 15-minute Discovery Chat</h2>
+    <p class="section-sub">A short conversation about your QA maturity, team development goals, CoE vision, or AI-QA roadmap.</p>
+
+    <div class="contact-card">
+      <h3>Let’s have a direct conversation</h3>
+      <p>US-friendly scheduling. Replies within one business day.</p>
+
+      <div class="contact-primary-row">
+        <a class="btn btn-primary" href="https://cal.com/peter-fedyshyn-pnhmog" target="_blank" rel="noopener">Book a 15-min Discovery Chat</a>
+        <button class="copy-link-btn" type="button" id="copyEmailBtn">Copy email</button>
+      </div>
+      <div class="copy-status" id="copyStatus" aria-live="polite"></div>
+
+      <div class="contact-secondary-links">
+        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=fedyshyn.petr@gmail.com&su=QE%20Leadership%20%E2%80%94%20Discovery%20request" target="_blank" rel="noopener">Email via Gmail ↗</a>
+        <a href="https://www.linkedin.com/in/petro-fedyshyn/" target="_blank" rel="noopener">Message on LinkedIn ↗</a>
+        <span style="color:#94a3b8;">fedyshyn.petr@gmail.com</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">© 2027 Petro Fedyshyn</div>
+</footer>
+
+<script>
+  /* 1. HERO FOCUS SWITCHER */
+  const btnFocusLead = document.getElementById('btnFocusLead');
+  const btnFocusCoe = document.getElementById('btnFocusCoe');
+  const heroLead = document.getElementById('heroLead');
+  const heroPrimaryCta = document.getElementById('heroPrimaryCta');
+  const heroSecondaryCta = document.getElementById('heroSecondaryCta');
+
+  const leadCopy = {
+    lead: 'Quality Engineering Manager with 10+ years owning testing functions and leading teams. I bring a clear vision and hands-on execution to contribute to <strong>team development, CoE standards, and reliable AI-driven delivery</strong> — open to full-time leadership roles or advisory engagements.',
+    primaryText: 'Book a 15-min Chat',
+    secondaryText: 'View Proof of Impact',
+    secondaryHref: '#impact'
+  };
+
+  const coeCopy = {
+    lead: 'I bring a practical blueprint for QA maturity, CoE governance, and dual-track AI-QA (AI for QA + QA for AI) with human-in-the-loop guardrails — applicable as a full-time QE Manager / Practice Lead or a scoped 2–6 week diagnostic.',
+    primaryText: 'Book a 15-min Chat',
+    secondaryText: 'Explore Diagnostic Scope',
+    secondaryHref: '#approach'
+  };
+
+  function setHeroFocus(mode) {
+    const isLead = mode === 'lead';
+    btnFocusLead.classList.toggle('active', isLead);
+    btnFocusCoe.classList.toggle('active', !isLead);
+    btnFocusLead.setAttribute('aria-selected', isLead ? 'true' : 'false');
+    btnFocusCoe.setAttribute('aria-selected', !isLead ? 'true' : 'false');
+
+    const c = isLead ? leadCopy : coeCopy;
+    heroLead.innerHTML = c.lead;
+    heroPrimaryCta.textContent = c.primaryText;
+    heroSecondaryCta.textContent = c.secondaryText;
+    heroSecondaryCta.setAttribute('href', c.secondaryHref);
+  }
+
+  btnFocusLead.addEventListener('click', () => setHeroFocus('lead'));
+  btnFocusCoe.addEventListener('click', () => setHeroFocus('coe'));
+
+  /* 2. APPROACH 2-TAB SWITCHER */
+  const tabOnboard = document.getElementById('tabOnboard');
+  const tabDiag = document.getElementById('tabDiag');
+  const panelOnboard = document.getElementById('panelOnboard');
+  const panelDiag = document.getElementById('panelDiag');
+
+  function setApproachTab(which) {
+    const isOnboard = which === 'onboard';
+    tabOnboard.classList.toggle('active', isOnboard);
+    tabDiag.classList.toggle('active', !isOnboard);
+    tabOnboard.setAttribute('aria-selected', isOnboard ? 'true' : 'false');
+    tabDiag.setAttribute('aria-selected', !isOnboard ? 'true' : 'false');
+    panelOnboard.classList.toggle('active', isOnboard);
+    panelDiag.classList.toggle('active', !isOnboard);
+  }
+
+  tabOnboard.addEventListener('click', () => setApproachTab('onboard'));
+  tabDiag.addEventListener('click', () => setApproachTab('diag'));
+
+  /* 3. 11-DIMENSION MATURITY MODEL */
+  const dimensions = [
+    {
+      name: "Quality Culture & Ownership",
+      adhoc: "QA is treated as a late-stage gatekeeper; defects are seen as tester-owned; product and engineering have limited quality dialogue.",
+      structured: "Teams begin sharing quality accountability; developers and testers coordinate earlier; acceptance criteria are reviewed with business stakeholders.",
+      integrated: "Quality is embedded across delivery roles; product, engineering, and QA co-author acceptance criteria; internal communities align standards.",
+      continuous: "Quality is a shared engineering discipline; the whole team owns customer outcomes and preventive controls; continuous learning is routine."
+    },
+    {
+      name: "Iteration Validation Flow",
+      adhoc: "Validation is unscheduled inside the sprint; work is tested after code completion when time allows; heavy reliance on handovers.",
+      structured: "Most stories are validated during the sprint, though late bottlenecks push edge cases to later cycles; a basic test approach emerges.",
+      integrated: "Sprint commitments include explicit validation; testing begins alongside development; WIP limits keep flow steady; teams own end-to-end checks.",
+      continuous: "Small increments flow continuously to production with automated and exploratory checks; validation is risk-weighted from discovery to deploy."
+    },
+    {
+      name: "Defect Control & Prevention",
+      adhoc: "Defect handling is reactive; logging is inconsistent; triage is ad-hoc; backlogs grow and P1/P2 fixes routinely slip.",
+      structured: "Standard defect workflows and templates are in place; regular triage prioritizes issues; dashboards show open/closed and aging trends.",
+      integrated: "Root-cause and impact analysis drive prevention; CI and code reviews catch issues early; SLAs are met and carryover stays low.",
+      continuous: "Defect prevention is part of engineering flow; telemetry flags risky changes pre-merge; automated routing closes loops with negligible backlog."
+    },
+    {
+      name: "Regression Safety Net",
+      adhoc: "Impact analysis is informal; regression is manual and reactive; coverage depends on tribal knowledge and external execution.",
+      structured: "Core regression packs are organized; checks run at sprint boundaries; critical paths gain partial automation and version control.",
+      integrated: "Automated regression runs in CI several times per sprint; coverage, pass rate, and duration are tracked; scope is planned collaboratively.",
+      continuous: "Regression is prioritized by change risk and production telemetry; deterministic checks run at scale with real-time health visibility."
+    },
+    {
+      name: "Inclusive Accessibility Assurance",
+      adhoc: "Accessibility ownership is informal; training is limited; checks happen sporadically without tracking.",
+      structured: "Advocates coordinate with engineering and product; browser scanners and manual checks are logged in issue tracking; onboarding covers basics.",
+      integrated: "WCAG AA criteria sit in Definition of Done; manual and automated audits complement each other; engineers get direct specialist feedback.",
+      continuous: "Accessibility is engineered into component libraries and CI; domain advocates drive proactive remediation and universal design."
+    },
+    {
+      name: "Test Strategy & Scoping",
+      adhoc: "Planning is ad-hoc; coverage gaps and overlaps are common; test design is disconnected from business priorities.",
+      structured: "Teams co-plan iteration testing from user stories and acceptance criteria; automation candidates are identified early.",
+      integrated: "Sprint and release plans define scope, environments, and test data; traceability links requirements to manual and automated evidence.",
+      continuous: "Planning is continuous and risk-calibrated; strategy adapts dynamically to architecture changes and product telemetry."
+    },
+    {
+      name: "Quality Telemetry & KPIs",
+      adhoc: "Measurement is sporadic; teams track raw defect counts and execution status without acting on trends.",
+      structured: "Structured dashboards report requirement coverage, severity, aging, and execution status; trends inform retrospectives.",
+      integrated: "Telemetry covers escaped defects, flaky tests, regression efficiency, root-cause distribution, and MTTR; data drives decisions.",
+      continuous: "Predictive and business-aligned indicators (release risk, customer impact, quality debt, token/model spend) guide strategy."
+    },
+    {
+      name: "Automated Verification Pipeline",
+      adhoc: "Scripts are isolated and brittle; tooling choices are ad-hoc; runs are local and manual with low pass rates.",
+      structured: "A central repository and coding standards emerge; critical flows are automated and wired to early CI; owners maintain shared suites.",
+      integrated: "Layered automation (unit, contract, API, UI) runs reliably in pipelines with peer review; flakiness, speed, and coverage thresholds are tracked.",
+      continuous: "Automation is a platform capability: parallelized, headless, AI-assisted where safe, and governed by human-in-the-loop quality gates."
+    },
+    {
+      name: "AI Governance & Agent Oversight",
+      adhoc: "AI tools are used informally or not at all; no evaluation rubrics, prompt safety rules, or human review gates exist for model outputs.",
+      structured: "Selected AI helpers are piloted with defined scope; basic validation rules and manual review catch obvious false positives; data boundaries are documented.",
+      integrated: "Agent pools run in pipelines under an orchestrator and judge gate; LLM-as-a-judge rubrics, red-team checks, and false-positive tracking govern releases.",
+      continuous: "Autonomous agents operate under continuous human-in-the-loop oversight; deterministic sentinels, token/spend telemetry, and adaptive policy controls prevent drift and regression masking."
+    },
+    {
+      name: "Consumer Contract Assurance",
+      adhoc: "Downstream API consumption lacks automated verification; provider updates trigger manual smoke checks.",
+      structured: "Consumers rely on mocks and local contract checks; expectations are documented and shared with teams.",
+      integrated: "Consumer-driven contracts publish from pull requests; deployment gates verify compatibility before release.",
+      continuous: "Producer pipelines execute consumer expectations in integration flows; deployment evidence is continuously recorded and environment-aware."
+    },
+    {
+      name: "Provider API Assurance",
+      adhoc: "API checks are manual and happy-path focused; documentation and environment coverage are minimal.",
+      structured: "Automated API suites cover edge and negative cases; tests are versioned, mocked, and connected to basic CI across environments.",
+      integrated: "Contract verification, performance, and security checks run in CI; virtualized dependencies and metrics support reliable releases.",
+      continuous: "AI-assisted test generation, continuous contract verification, and self-adaptive checks operate shift-left with real-time observability."
+    }
+  ];
+
+  const controls = document.getElementById('dimControls');
+  const dimPanel = document.getElementById('dimPanel');
+  const activeDimName = document.getElementById('activeDimName');
+  let active = 0;
+
+  function renderDimensions() {
+    controls.innerHTML = '';
+    dimensions.forEach((d, i) => {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'm-tab' + (i === active ? ' active' : '');
+      b.textContent = d.name;
+      b.setAttribute('aria-pressed', i === active ? 'true' : 'false');
+      b.addEventListener('click', () => { active = i; renderDimensions(); });
+      controls.appendChild(b);
+    });
+
+    const d = dimensions[active];
+    activeDimName.textContent = d.name;
+
+    dimPanel.innerHTML =
+      '<div class="m-stage-card adhoc">' +
+        '<span class="m-stage-badge">Ad-hoc</span>' +
+        '<p>' + d.adhoc + '</p>' +
+      '</div>' +
+      '<div class="m-stage-card structured">' +
+        '<span class="m-stage-badge">Structured</span>' +
+        '<p>' + d.structured + '</p>' +
+      '</div>' +
+      '<div class="m-stage-card integrated">' +
+        '<span class="m-stage-badge">Integrated</span>' +
+        '<p>' + d.integrated + '</p>' +
+      '</div>' +
+      '<div class="m-stage-card continuous">' +
+        '<span class="m-stage-badge">Continuous</span>' +
+        '<p>' + d.continuous + '</p>' +
+      '</div>';
+  }
+  renderDimensions();
+
+  /* 4. COPY EMAIL */
+  const copyBtn = document.getElementById('copyEmailBtn');
+  const copyStatus = document.getElementById('copyStatus');
+
+  copyBtn.addEventListener('click', async () => {
+    const email = 'fedyshyn.petr@gmail.com';
+    try {
+      await navigator.clipboard.writeText(email);
+      copyStatus.textContent = 'Copied: ' + email;
+    } catch (err) {
+      const ta = document.createElement('textarea');
+      ta.value = email;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand('copy');
+        copyStatus.textContent = 'Copied: ' + email;
+      } catch (e2) {
+        copyStatus.textContent = 'Email: ' + email;
+      }
+      document.body.removeChild(ta);
+    }
+  });
+</script>
+</body>
+</html>
